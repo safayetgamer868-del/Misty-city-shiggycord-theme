@@ -10,8 +10,8 @@
   ],
   "background": {
     "url": "https://raw.githubusercontent.com/safayetgamer868-del/Misty-city-shiggycord-theme/refs/heads/main/4c1a078e-5de9-4285-9fb5-b63b41da9130.jpeg",
-    "blur": 0.8,
-    "alpha": 0.35,
+    "blur": 0,
+    "alpha": 0.85,
     "size": "cover",
     "position": "center"
   },

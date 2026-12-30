@@ -1,6 +1,6 @@
 {
   "name": "𝐅𝐮𝐜𝐤𝐢𝐧𝐠_𝐈𝐧𝐬𝐚𝐧𝐢𝐭𝐲𝐄𝐠𝐠𝐜𝐡𝐚𝐧",
-  "description": "Pure AMOLED black with a balanced white and grey interface, using the Misty City background.",
+  "description": "AMOLED black theme with mixed charcoal, black and grey buttons, subtle grey borders, and the Misty City background.",
   "version": "1",
   "authors": [
     {
@@ -11,7 +11,7 @@
   "background": {
     "url": "https://raw.githubusercontent.com/safayetgamer868-del/Misty-city-shiggycord-theme/refs/heads/main/7a3963ef-902a-43d6-a77c-184be3cf1e4d.jpeg",
     "blur": 0,
-    "alpha": 0.85,
+    "alpha": 0.75,
     "size": "cover",
     "position": "center"
   },
@@ -43,70 +43,70 @@
       "#2A2A2A"
     ],
     "BACKGROUND_BASE_LOW": [
-      "#000000"
+      "#00000055"
     ],
     "BACKGROUND_BASE_LOWER": [
-      "#000000"
+      "#00000044"
     ],
     "BACKGROUND_BASE_LOWEST": [
-      "#000000"
+      "#00000033"
     ],
     "REDESIGN_BUTTON_SECONDARY_BORDER": [
-      "#000000"
+      "#777777"
     ],
     "BACKGROUND_MOD_STRONG": [
-      "#000000"
+      "#00000066"
     ],
     "BACKGROUND_ACCENT": [
-      "#08080830"
+      "#00000030"
     ],
     "BACKGROUND_FLOATING": [
-      "#000000"
+      "#00000088"
     ],
     "PANEL_BG": [
-      "#000000"
+      "#00000066"
     ],
     "BACKGROUND_SCRIM": [
-      "#000000B2"
+      "#00000080"
     ],
     "BACKGROUND_MESSAGE_HOVER": [
-      "#D9D9D9"
+      "#00000066"
     ],
     "BACKGROUND_MOD_MUTED": [
-      "#000000"
+      "#00000055"
     ],
     "EMBED_BACKGROUND": [
-      "#000000D0"
+      "#000000B0"
     ],
     "MESSAGE_MENTIONED_BACKGROUND_DEFAULT": [
       "#D9D9D940"
     ],
     "BG_SURFACE_OVERLAY_TMP": [
-      "#000000"
+      "#00000066"
     ],
     "REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
-      "#00000000"
+      "#161616B8"
     ],
     "BUTTON_OUTLINE_BRAND_BOARDER": [
-      "#000000"
+      "#8C8C8C"
     ],
     "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
-      "#000000"
+      "#171717"
     ],
     "REDESIGN_CHAT_INPUT_BACKGROUND": [
-      "#000000"
+      "#00000099"
     ],
     "REDESIGN_BUTTON_PRIMARY_PRESSED_BACKGROUND": [
-      "#000000"
+      "#3A3A3A"
     ],
     "REDESIGN_INPUT_CONTROL_SELECTED": [
-      "#D9D9D9"
+      "#BFBFBF"
     ],
     "MOBILE_ANDROID_BUTTON_BACKGROUND_RIPPLE": [
-      "#FFFFFF30"
+      "#BFBFBF35"
     ],
     "BACKGROUND_BRAND": [
-      "#D9D9D9"
+      "#BFBFBF"
     ],
     "TEXT_LINK": [
       "#D9D9D9"
@@ -118,31 +118,31 @@
       "#D9D9D9"
     ],
     "CARD_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000077"
     ],
     "REDESIGN_CHANNEL_NAME_TEXT": [
       "#D9D9D9"
     ],
     "CONTROL_EXPRESSIVE_BACKGROUND_DEFAULT": [
-      "#D9D9D9"
+      "#BFBFBF"
     ],
     "CONTROL_EXPRESSIVE_BACKGROUND_ACTIVE": [
-      "#B5B5B5"
+      "#8C8C8C"
     ],
     "APP_FRAME_BORDER": [
       "#FFFFFF14"
     ],
     "BACKGROUND_APP_LAUNCHER_CARD_DEFAULT": [
-      "#000000"
+      "#00000077"
     ],
     "BACKGROUND_APP_LAUNCHER_ROW_DEFAULT": [
-      "#000000"
+      "#00000066"
     ],
     "BACKGROUND_MOD_NORMAL": [
-      "#000000"
+      "#00000066"
     ],
     "BACKGROUND_MOD_SUBTLE": [
-      "#000000"
+      "#00000044"
     ],
     "BADGE_BACKGROUND_DEFAULT": [
       "#000000"
@@ -154,16 +154,16 @@
       "#FFFFFF14"
     ],
     "CARD_MUTED_BG": [
-      "#000000"
+      "#00000066"
     ],
     "CARD_MUTED_PRESSED_BG": [
-      "#000000"
+      "#00000077"
     ],
     "CARD_SECONDARY_BACKGROUND_ACTIVE": [
-      "#000000"
+      "#00000077"
     ],
     "CARD_SECONDARY_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000066"
     ],
     "CHAT_BORDER": [
       "#FFFFFF14"
@@ -175,61 +175,61 @@
       "#FFFFFF14"
     ],
     "CONTROL_CRITICAL_SECONDARY_BACKGROUND_ACTIVE": [
-      "#000000"
+      "#383838"
     ],
     "CONTROL_CRITICAL_SECONDARY_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#171717"
     ],
     "CONTROL_CRITICAL_SECONDARY_BORDER_ACTIVE": [
-      "#FFFFFF0A"
+      "#BFBFBF"
     ],
     "CONTROL_CRITICAL_SECONDARY_BORDER_DEFAULT": [
-      "#FFFFFF0A"
+      "#77777766"
     ],
     "CONTROL_ICON_ONLY_BACKGROUND_ACTIVE": [
-      "#000000"
+      "#383838"
     ],
     "CONTROL_OVERLAY_PRIMARY_BORDER_DEFAULT": [
-      "#FFFFFF14"
+      "#A6A6A666"
     ],
     "CONTROL_OVERLAY_SECONDARY_BORDER_DEFAULT": [
-      "#FFFFFF0A"
+      "#77777766"
     ],
     "CONTROL_SECONDARY_BACKGROUND_ACTIVE": [
-      "#000000"
+      "#383838"
     ],
     "CONTROL_SECONDARY_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#171717"
     ],
     "CONTROL_SECONDARY_BORDER_ACTIVE": [
-      "#FFFFFF0A"
+      "#BFBFBF"
     ],
     "CONTROL_SECONDARY_BORDER_DEFAULT": [
-      "#FFFFFF0A"
+      "#77777766"
     ],
     "GUILD_FOLDER_BACKGROUND": [
-      "#000000"
+      "#00000077"
     ],
     "INPUT_BORDER_DEFAULT": [
       "#FFFFFF1F"
     ],
     "INTERACTIVE_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000055"
     ],
     "INTERACTIVE_BACKGROUND_HOVER": [
-      "#000000"
+      "#00000077"
     ],
     "INTERACTIVE_BACKGROUND_SELECTED": [
-      "#000000"
+      "#00000088"
     ],
     "KEYWORD_HIGHLIGHT_BACKGROUND": [
       "#FFFFFF1F"
     ],
     "MESSAGE_BACKGROUND_HOVER": [
-      "#000000"
+      "#00000066"
     ],
     "MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED": [
-      "#000000"
+      "#00000077"
     ],
     "MOBILE_CHATINPUT_BORDER_ACTIVE": [
       "#FFFFFF14"
@@ -244,22 +244,22 @@
       "#FFFFFF0A"
     ],
     "MOBILE_EMOJI_BUTTON_BACKGROUND": [
-      "#000000"
+      "#00000077"
     ],
     "MOBILE_FLOATING_ACCESSORY_BORDER": [
       "#FFFFFF14"
     ],
     "MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000077"
     ],
     "MOBILE_HEADER_BORDER": [
       "#FFFFFF28"
     ],
     "MOBILE_SEGMENTED_CONTROL_BACKGROUND": [
-      "#000000"
+      "#171717"
     ],
     "MOBILE_SEGMENTED_CONTROL_INDICATOR_BACKGROUND": [
-      "#FFFFFF28"
+      "#777777"
     ],
     "PROGRESSBAR_TRACK_BACKGROUND": [
       "#FFFFFF1F"
@@ -268,16 +268,16 @@
       "#FFFFFF45"
     ],
     "REACTION_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000066"
     ],
     "REACTION_BORDER_DEFAULT": [
       "#FFFFFF14"
     ],
     "REDESIGN_BUTTON_TERTIARY_PRESSED_BACKGROUND": [
-      "#000000"
+      "#383838"
     ],
     "STAGE_CARD_PILL_BG": [
-      "#000000"
+      "#00000077"
     ],
     "STANDALONE_CHANNEL_HEADER_BORDER": [
       "#FFFFFF14"
@@ -289,13 +289,13 @@
       "#FFFFFF14"
     ],
     "TABLEROW_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000055"
     ],
     "TABLEROW_BACKGROUND_PRESSED": [
-      "#000000"
+      "#00000077"
     ],
     "USER_PROFILE_CONTAINER_BACKGROUND": [
-      "#000000"
+      "#00000077"
     ],
     "REDESIGN_CHANNEL_NAME_MUTED_TEXT": [
       "#9A9A9A"
@@ -322,7 +322,7 @@
       "#D9D9D933"
     ],
     "BACKGROUND_SURFACE_HIGH": [
-      "#000000"
+      "#00000066"
     ],
     "BACKGROUND_MENTIONED": [
       "#D9D9D914"
@@ -343,10 +343,10 @@
       "#D9D9D90F"
     ],
     "BG_SURFACE_RAISED": [
-      "#000000"
+      "#00000066"
     ],
     "CARD_SECONDARY_BG": [
-      "#000000"
+      "#00000066"
     ],
     "THREAD_CHANNEL_SPINE": [
       "#D9D9D9"
@@ -358,7 +358,7 @@
       "#000000"
     ],
     "INPUT_BACKGROUND_DEFAULT": [
-      "#000000"
+      "#00000099"
     ],
     "TEXT_SUBTLE": [
       "#FFFFFF"
@@ -370,13 +370,13 @@
       "#FFFFFF"
     ],
     "INTERACTIVE_BACKGROUND_ACTIVE": [
-      "#000000"
+      "#00000088"
     ],
     "REDESIGN_INPUT_CONTROL_ACTIVE_BG": [
-      "#000000"
+      "#242424"
     ],
     "BUTTON_OUTLINE_DANGER_BORDER": [
-      "#B5B5B5"
+      "#777777"
     ],
     "BORDER_MUTED": [
       "#FFFFFF07"
@@ -400,10 +400,10 @@
     "PRIMARY_660": "#000000",
     "PRIMARY_700": "#000000",
     "PRIMARY_800": "#D9D9D970",
-    "BRAND_260": "#D9D9D9",
-    "BRAND_360": "#D9D9D9",
-    "BRAND_500": "#1A1A1A",
-    "BRAND_560": "#000000",
+    "BRAND_260": "#BFBFBF",
+    "BRAND_360": "#8C8C8C",
+    "BRAND_500": "#292929",
+    "BRAND_560": "#111111",
     "RED_400": "#303030",
     "RED_430": "#000000",
     "GREEN_360": "#D9D9D9",
@@ -528,8 +528,8 @@
     "NEUTRAL_99": "#000000",
     "GREEN_NEW_22": "#D9D9D9",
     "GREEN_NEW_25": "#D9D9D9",
-    "CONTROL_CONNECTED_BACKGROUND_DEFAULT": "#D9D9D9",
-    "CONTROL_CONNECTED_BACKGROUND_ACTIVE": "#B5B5B5",
+    "CONTROL_CONNECTED_BACKGROUND_DEFAULT": "#BFBFBF",
+    "CONTROL_CONNECTED_BACKGROUND_ACTIVE": "#8C8C8C",
     "OPACITY_GREEN_8": "#D9D9D914",
     "OPACITY_GREEN_52": "#D9D9D985",
     "BLACK_500": "#000000",
@@ -720,16 +720,16 @@
     "BLUE_NEW_7": "#D9D9D9",
     "BLUE_NEW_8": "#D9D9D9",
     "BLUE_NEW_9": "#D9D9D9",
-    "BRAND_160": "#F5F5F5",
+    "BRAND_160": "#E6E6E6",
     "BRAND_200": "#D9D9D9",
-    "BRAND_230": "#D9D9D9",
-    "BRAND_300": "#D9D9D9",
-    "BRAND_330": "#D9D9D9",
-    "BRAND_345": "#D9D9D9",
-    "BRAND_400": "#D9D9D9",
-    "BRAND_430": "#D9D9D9",
-    "BRAND_460": "#CECECE",
-    "BRAND_530": "#C7C7C7",
+    "BRAND_230": "#CCCCCC",
+    "BRAND_300": "#B3B3B3",
+    "BRAND_330": "#A6A6A6",
+    "BRAND_345": "#999999",
+    "BRAND_400": "#808080",
+    "BRAND_430": "#737373",
+    "BRAND_460": "#666666",
+    "BRAND_530": "#202020",
     "CHECKPOINT_EMOJIS_GRADIENT_START": "#CECECE",
     "CHECKPOINT_EMOJIS_PRIMARY": "#D9D9D9",
     "CHECKPOINT_EMOJIS_SECONDARY": "#C7C7C7",
